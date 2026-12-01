@@ -20,6 +20,8 @@ A preview of what this project looks like when deployed can be viewed on Vercel 
 ## Project Structure
 ```
 Web-Page-For-Manipulating-Arrays-JavaScript/
+└─Project-Photos       # Screenshots of the project deployment on Vercel for easy reference
+├    └─ Reference_Image.png
 ├─ README.md
 ├─ index.html          # Landing page.
 ├─ script.js           # File containing the JavaScript for the page.
