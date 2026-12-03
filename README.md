@@ -26,3 +26,6 @@ Web-Page-For-Manipulating-Arrays-JavaScript/
 ├─ script.js           # File containing the JavaScript for the page.
 └─ style.css           # Page styling.
 ```
+
+## Installation
+The project files can be downloaded as-is, and the website can be launched by opening index.html in a web browser.
